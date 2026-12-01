@@ -1,7 +1,7 @@
 # hun1hun1
 
 게임 클라이언트 프로그래머를 준비하고 있습니다.
-주로 C++을 사용하며, Unity와 Unreal Engine으로 게임을 개발합니다.
+주로 C++과 C#을 사용하며, Unity와 Unreal Engine으로 게임을 개발합니다.
 
 ## 대표 프로젝트
 
@@ -34,7 +34,7 @@
 # English
 
 I'm preparing for a career in game client programming.
-I primarily use C++ and develop games with Unity and Unreal Engine.
+I primarily use C++, C# and develop games with Unity and Unreal Engine.
 
 ## Featured Project
 
